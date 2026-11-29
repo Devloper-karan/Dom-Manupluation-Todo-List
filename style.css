@@ -41,3 +41,20 @@
    border-radius: 5px;
    cursor: pointer;
  }
+
+ ul{
+  padding: 0px;
+  list-style: none;
+ }
+
+ li{
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+ }
+ li:hover{
+  background-color: aliceblue;
+ }
+
+ li:last-child{
+  border-bottom: none;
+ }
